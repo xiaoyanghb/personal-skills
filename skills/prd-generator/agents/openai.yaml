@@ -1,0 +1,13 @@
+interface:
+  display_name: "PRD 生成"
+  short_description: "基于已闭环需求事实表生成可评审、可验收的产品需求文档"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+  default_prompt: "请使用 $prd-generator 基于已闭环的需求事实表生成或更新正式 PRD。"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
