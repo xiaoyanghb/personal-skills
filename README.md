@@ -2,6 +2,10 @@
 
 Personal Codex and ChatGPT skills managed as complete, self-contained skill packages.
 
+## Product Manager Workflow
+
+- [产品经理工作流与 Skill 使用说明](PRODUCT-MANAGER-WORKFLOW.md)
+
 ## Skills
 
 - `business-product-function-diagrams`
