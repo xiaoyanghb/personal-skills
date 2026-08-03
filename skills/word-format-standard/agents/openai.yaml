@@ -1,0 +1,13 @@
+interface:
+  display_name: Word 文档格式规范
+  short_description: 统一规范 Word 文档的字体、字号、段落和表格样式
+  default_prompt: 使用 $word-format-standard 创建或调整这份 Word 文档的排版。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
