@@ -1,0 +1,12 @@
+interface:
+  display_name: prd auditor
+  short_description: 专门用于审查产品需求文档（PRD）的质量和完整性。基于“产品设计最佳实践检查清单”，自动扫描文档中的潜在漏洞、逻辑缺失和体验问题。支持整体文档审查和单页面详细审查。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
