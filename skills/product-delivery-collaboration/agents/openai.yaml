@@ -1,0 +1,11 @@
+interface:
+  display_name: "产品交付协作"
+  short_description: "统筹需求澄清、PRD、原型、多产物变更、交付与全程质量"
+  default_prompt: "请使用 $product-delivery-collaboration 统筹本次需求的澄清、PRD、原型、变更影响和最终交付。"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
