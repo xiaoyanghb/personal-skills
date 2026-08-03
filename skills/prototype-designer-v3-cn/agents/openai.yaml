@@ -1,0 +1,13 @@
+interface:
+  display_name: prototype designer v3 cn
+  short_description: 基于需求文档执行高保真原型交付的中文分步工作流技能，涵盖蓝图定义、数据字段规范、自动化环境搭建脚本、逐页开发、产品文档、迭代修改、交互式展示系统和全局变更管理。当用户要求根据需求文档推进原型设计、生成
+    blueprint/data-specs/setup.js/页面或展示页时使用。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
