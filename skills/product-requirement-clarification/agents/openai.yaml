@@ -1,0 +1,15 @@
+interface:
+  display_name: "\u4EA7\u54C1\u9700\u6C42\u6F84\u6E05"
+  short_description: "\u5728\u751F\u6210PRD\u3001\u6D41\u7A0B\u548C\u539F\u578B\u524D\
+    \u6F84\u6E05\u9700\u6C42\u89C4\u5219\u5E76\u5F62\u6210\u9700\u6C42\u57FA\u7EBF"
+  default_prompt: "\u8BF7\u4F7F\u7528 $product-requirement-clarification \u68B3\u7406\
+    \u6211\u7684\u521D\u59CB\u9700\u6C42\uFF0C\u7ED9\u51FA\u7F3A\u5931\u9879\u548C\
+    \u5E38\u89C4\u5EFA\u8BAE\uFF0C\u5F85\u6211\u786E\u8BA4\u540E\u5F62\u6210\u9700\
+    \u6C42\u57FA\u7EBF\u3002"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
