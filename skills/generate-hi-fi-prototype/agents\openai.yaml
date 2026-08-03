@@ -1,0 +1,4 @@
+interface:
+  display_name: "高保真原型生成"
+  short_description: "从 PRD 生成闭环高保真原型、页面需求和说明册"
+  default_prompt: "Use $generate-hi-fi-prototype to turn this PRD into a runnable, mock-data high-fidelity prototype with per-page requirements and a side-by-side showcase."
