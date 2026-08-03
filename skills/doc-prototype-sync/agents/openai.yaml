@@ -1,0 +1,12 @@
+interface:
+  display_name: doc prototype sync
+  short_description: 全局扫描需求文档与原型代码之间的差异，并支持双向同步对齐。当用户要求校验差异，或希望将文档与当前代码对齐时调用此技能。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
